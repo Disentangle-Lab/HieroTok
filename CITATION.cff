@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: If you use this benchmark, tokenizer, or results, please cite this repository.
 title: "HieroTok: Morphological & Multimodal Hieroglyphic Tokenization Benchmark for Earlier Egyptian"
 version: "1.0.0"
+doi: 10.5281/zenodo.24618798
 authors:
   - family-names: Contreras
     given-names: Maria

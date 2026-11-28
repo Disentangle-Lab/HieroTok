@@ -1,6 +1,7 @@
 # HieroTok
 
 [![CI](https://github.com/Disentangle-Lab/HieroTok/actions/workflows/ci.yml/badge.svg)](https://github.com/Disentangle-Lab/HieroTok/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24618798.svg)](https://doi.org/10.5281/zenodo.24618798)
 [![License: MIT](https://img.shields.io/badge/License-MIT-475569.svg)](LICENSE)
 
 **Morphological & Multimodal Hieroglyphic Tokenization Benchmark for Earlier Egyptian**
@@ -153,8 +154,10 @@ Code and benchmark artifacts are released under the **MIT License**. The underly
 @software{contreras2026hierotok,
   author       = {Contreras, Maria},
   title        = {{HieroTok}: Morphological and Multimodal Hieroglyphic Tokenization Benchmark for Earlier Egyptian},
+  version      = {1.0.0},
   year         = {2026},
-  publisher    = {GitHub — Disentangle Lab},
-  url          = {https://github.com/Disentangle-Lab/HieroTok}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24618798},
+  url          = {https://doi.org/10.5281/zenodo.24618798}
 }
 ```
