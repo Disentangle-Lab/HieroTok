@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use this benchmark, tokenizer, or results, please cite this repository.
+title: "HieroTok: Morphological & Multimodal Hieroglyphic Tokenization Benchmark for Earlier Egyptian"
+authors:
+  - family-names: Contreras
+    given-names: Maria
+    alias: macmaky
+    affiliation: Disentangle Lab
+url: https://github.com/Disentangle-Lab/HieroTok
+repository-code: https://github.com/Disentangle-Lab/HieroTok
+license: MIT
+date-released: "2026-11-27"
+keywords:
+  - ancient-egyptian
+  - hieroglyphs
+  - tokenization
+  - morphology
+  - multimodal-nlp
+  - low-resource-nlp

@@ -1,0 +1,9 @@
+datasets>=2.18
+tokenizers>=0.19
+morfessor>=2.0.6
+torch>=2.1
+sacrebleu>=2.4
+scipy>=1.11
+pandas>=2.1
+numpy>=1.26
+matplotlib>=3.8
