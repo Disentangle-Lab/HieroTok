@@ -1,5 +1,8 @@
 # HieroTok
 
+[![CI](https://github.com/Disentangle-Lab/HieroTok/actions/workflows/ci.yml/badge.svg)](https://github.com/Disentangle-Lab/HieroTok/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-475569.svg)](LICENSE)
+
 **Morphological & Multimodal Hieroglyphic Tokenization Benchmark for Earlier Egyptian**
 
 **Author:** Maria Contreras ([Disentangle Lab](https://github.com/Disentangle-Lab)) ([@macmaky](https://www.kaggle.com/macmaky))  
@@ -122,7 +125,18 @@ HieroTok/
 │   ├── 01_phase0_phase1_transliteration.ipynb  # EDA, MBA, de-notated benchmark, POS/MT & OOV coverage
 │   ├── 02_phase2_hieroglyphs_multimodal.ipynb  # Exp 2A (vocab sweep), 2B (ablations), 2C (glyph MT), 2D
 │   └── 03_final_10seed_confirmation.ipynb      # 10-seed Phase 1 hybrid/core & Phase 2 multimodal + stats
+├── results/                                    # Per-seed CSV tables (473 total runs across Phases 1–2)
+│   ├── phase1_pos_10seeds.csv                  # 80 runs (7 core × 10 seeds + 2 extra hybrids × 5 seeds)
+│   ├── phase1_mt_10seeds.csv                   # 80 runs (7 core × 10 seeds + 2 extra hybrids × 5 seeds)
+│   ├── phase2a_glyph_vocab_5seeds.csv          # 110 runs (vocab sweep 1500–8000)
+│   ├── phase2b_determinative_ablation_5seeds.csv # 60 runs (6 ablations × 2 tokenizers × 5 seeds)
+│   ├── phase2c_glyph_mt_3seeds.csv             # 33 runs (unimodal glyph vs translit MT)
+│   ├── phase2d_multimodal_pos_10seeds.csv      # 60 runs (multimodal POS, 10 seeds)
+│   └── phase2d_multimodal_mt_10seeds.csv       # 50 runs (multimodal MT, 10 seeds)
+├── tests/
+│   └── test_hierotok.py                        # Unit tests for orthography, PRPE, metrics & results CSVs
 ├── figures/                                    # Exported PNG figures from executed notebooks
+├── .github/workflows/ci.yml                    # GitHub Actions CI (Python 3.10 & 3.12)
 ├── CITATION.cff
 ├── LICENSE                                     # MIT
 ├── pyproject.toml

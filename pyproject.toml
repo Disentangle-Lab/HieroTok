@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hierotok"
-version = "0.1.0"
+version = "1.0.0"
 description = "Morphological (PRPE) and multimodal hieroglyphic tokenization toolkit and benchmark for Earlier Egyptian"
 readme = "README.md"
 license = { text = "MIT" }
