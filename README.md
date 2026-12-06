@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Disentangle-Lab/HieroTok/actions/workflows/ci.yml/badge.svg)](https://github.com/Disentangle-Lab/HieroTok/actions/workflows/ci.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24618798.svg)](https://doi.org/10.5281/zenodo.24618798)
-[![License: MIT](https://img.shields.io/badge/License-MIT-475569.svg)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-475569.svg)](LICENSE)
 
 **Morphological & Multimodal Hieroglyphic Tokenization Benchmark for Earlier Egyptian**
 
@@ -139,7 +139,7 @@ HieroTok/
 ├── figures/                                    # Exported PNG figures from executed notebooks
 ├── .github/workflows/ci.yml                    # GitHub Actions CI (Python 3.10 & 3.12)
 ├── CITATION.cff
-├── LICENSE                                     # MIT
+├── LICENSE                                     # Apache-2.0
 ├── pyproject.toml
 └── requirements.txt
 ```
@@ -148,7 +148,7 @@ HieroTok/
 
 ## Citation & License
 
-Code and benchmark artifacts are released under the **MIT License**. The underlying Earlier Egyptian corpus is from the *Thesaurus Linguae Aegyptiae* (`thesaurus-linguae-aegyptiae/tla-Earlier_Egyptian_original-v18-premium`, CC-BY-SA 4.0).
+Code and benchmark artifacts are released under the **Apache License 2.0**. The underlying Earlier Egyptian corpus is from the *Thesaurus Linguae Aegyptiae* (`thesaurus-linguae-aegyptiae/tla-Earlier_Egyptian_original-v18-premium`, CC-BY-SA 4.0).
 
 ```bibtex
 @software{contreras2026hierotok,
