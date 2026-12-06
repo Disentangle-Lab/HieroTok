@@ -1,0 +1,29 @@
+{
+  "title": "HieroTok: Morphological and Multimodal Hieroglyphic Tokenization Benchmark for Earlier Egyptian",
+  "upload_type": "software",
+  "description": "<p>HieroTok is a benchmark of morphological and multimodal (glyph-aware) tokenization for Earlier Egyptian, built on the Thesaurus Linguae Aegyptiae v18-premium corpus (12,773 Old/Middle Kingdom sentences). It measures morphological recovery, UPOS tagging and Egyptian-to-German translation across multiple seeds, and includes the package, notebooks, per-seed results and unit tests. Companion work: QuechuaTok (arXiv:2606.23943).</p><p><strong>License:</strong> Apache-2.0 (starting with v1.0.1; v1.0.0 was published under the MIT license). The underlying TLA corpus is CC-BY-SA 4.0.</p>",
+  "creators": [
+    {
+      "name": "Contreras, Maria",
+      "affiliation": "Disentangle Lab",
+      "orcid": "0009-0003-0749-4971"
+    }
+  ],
+  "keywords": [
+    "Earlier Egyptian",
+    "hieroglyphs",
+    "tokenization",
+    "morphology",
+    "multimodal",
+    "low-resource NLP"
+  ],
+  "license": "apache-2.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Disentangle-Lab/HieroTok",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
